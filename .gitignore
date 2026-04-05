@@ -1,0 +1,9 @@
+.build/
+.DS_Store
+.vscode/
+*.o
+*.d
+# Keep benchmark PNGs and CSV, but not the large JSON or exported masks
+benchmark_suite_results/benchmark_results.json
+benchmark_suite_results/masks/
+benchmark_results/
